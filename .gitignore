@@ -1,0 +1,69 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+FinanceBanking.csproj.user
+
+# Build folders
+bin/
+obj/
+publish/
+
+# MAUI specific
+.maui/
+.maui.cache/
+.maui.assets/
+
+# Platforms
+Platforms/Android/bin/
+Platforms/Android/obj/
+Platforms/iOS/bin/
+Platforms/iOS/obj/
+Platforms/MacCatalyst/bin/
+Platforms/MacCatalyst/obj/
+Platforms/Windows/bin/
+Platforms/Windows/obj/
+
+# Rider IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+.history/
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Blazor / Frontend
+wwwroot/lib/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Secrets & Environment
+secrets.json
+appsettings.*.json.user
+.env
+
+# Log files
+*.log
+
+# SQLite / local databases (if used)
+*.db
+*.db-shm
+*.db-wal
+
+# Mac / Linux
+.DS_Store
+Thumbs.db
+
+# Test files
+*.coverage
+*.coveragexml
+*.trx
+*.testsettings
